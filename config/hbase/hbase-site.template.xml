@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Portable Apache HBase Configuration Template (HDFS or Standalone Mode)
+  Placeholders (__PROJECT_ROOT__, __HBASE_ROOTDIR__, __DISTRIBUTED__, etc.)
+  are substituted by scripts/start_services.ps1 into data/hbase_conf/hbase-site.xml
+  at startup so no machine-specific paths are hardcoded in the repository.
+-->
+<configuration>
+  <property>
+    <name>hbase.rootdir</name>
+    <value>__HBASE_ROOTDIR__</value>
+  </property>
+  <property>
+    <name>hbase.cluster.distributed</name>
+    <value>__DISTRIBUTED__</value>
+  </property>
+  <property>
+    <name>hbase.zookeeper.quorum</name>
+    <value>localhost</value>
+  </property>
+  <property>
+    <name>hbase.zookeeper.property.clientPort</name>
+    <value>__ZOOKEEPER_PORT__</value>
+  </property>
+  <property>
+    <name>zookeeper.session.timeout</name>
+    <value>15000</value>
+  </property>
+  <property>
+    <name>hbase.zookeeper.property.dataDir</name>
+    <value>__ZOOKEEPER_DATA_DIR__</value>
+  </property>
+  <property>
+    <name>hbase.tmp.dir</name>
+    <value>__TMP_DIR__</value>
+  </property>
+  <property>
+    <name>hbase.master.port</name>
+    <value>__MASTER_PORT__</value>
+  </property>
+  <property>
+    <name>hbase.master.info.port</name>
+    <value>__MASTER_INFO_PORT__</value>
+  </property>
+  <property>
+    <name>hbase.regionserver.port</name>
+    <value>__REGIONSERVER_PORT__</value>
+  </property>
+  <property>
+    <name>hbase.regionserver.info.port</name>
+    <value>__REGIONSERVER_INFO_PORT__</value>
+  </property>
+  <property>
+    <name>hbase.unsafe.stream.capability.enforce</name>
+    <value>__UNSAFE_STREAM_ENFORCE__</value>
+  </property>
+</configuration>

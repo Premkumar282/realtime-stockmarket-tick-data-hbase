@@ -1,0 +1,36 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment & Secrets
+.env
+
+# Runtime Data, Logs & Generated Configs
+data/
+logs/
+*.log
+
+# Large Extracted Tools / Binaries (do not commit Hadoop or HBase distributions)
+tools/
+*.tar.gz
+*.zip
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated Datasets (keep small sample or README instructions, ignore large runs)
+datasets/raw/*.csv
+datasets/processed/*.csv
+!datasets/raw/.gitkeep
+!datasets/processed/.gitkeep
+
+# Temporary / Benchmark Run Artifacts (keep benchmark summaries, ignore local history)
+results/benchmarks/*.tmp
+results/ingestion_history.json

@@ -1,0 +1,4 @@
+records,batch_size,duration_sec,throughput_rps,succeeded,failed
+10000,100,1.1052,9048.3,10000,0
+10000,500,0.6664,15004.94,10000,0
+10000,2000,0.4696,21295.29,10000,0

@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-17T11:29:10Z",
+  "table_name": "stock_ticks",
+  "approx_rows_in_table": 10000,
+  "iterations_per_query": 10,
+  "hbase_mode": "hdfs",
+  "query_benchmarks": [
+    {
+      "query_type": "Latest 1 Tick (AAPL)",
+      "iterations": 10,
+      "rows_returned": 1,
+      "avg_latency_ms": 26.93,
+      "p50_latency_ms": 29.7,
+      "p95_latency_ms": 31.29,
+      "min_latency_ms": 10.53,
+      "max_latency_ms": 31.45
+    },
+    {
+      "query_type": "Latest 100 Ticks (AAPL)",
+      "iterations": 10,
+      "rows_returned": 100,
+      "avg_latency_ms": 35.68,
+      "p50_latency_ms": 35.22,
+      "p95_latency_ms": 41.15,
+      "min_latency_ms": 30.22,
+      "max_latency_ms": 41.24
+    },
+    {
+      "query_type": "Time-Range Scan (AAPL)",
+      "iterations": 10,
+      "rows_returned": 200,
+      "avg_latency_ms": 44.5,
+      "p50_latency_ms": 45.41,
+      "p95_latency_ms": 50.69,
+      "min_latency_ms": 35.0,
+      "max_latency_ms": 52.28
+    },
+    {
+      "query_type": "Price & Volume Filter (AAPL)",
+      "iterations": 10,
+      "rows_returned": 200,
+      "avg_latency_ms": 204.49,
+      "p50_latency_ms": 206.4,
+      "p95_latency_ms": 215.32,
+      "min_latency_ms": 191.17,
+      "max_latency_ms": 215.71
+    },
+    {
+      "query_type": "Multi-Symbol Query (3 Stocks)",
+      "iterations": 10,
+      "rows_returned": 300,
+      "avg_latency_ms": 181.68,
+      "p50_latency_ms": 182.33,
+      "p95_latency_ms": 194.64,
+      "min_latency_ms": 163.79,
+      "max_latency_ms": 195.66
+    }
+  ]
+}
