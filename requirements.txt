@@ -1,5 +1,7 @@
 # Core HBase & Big Data Python Dependencies
-# Verified with Python 3.11 and Apache HBase 2.5.10-hadoop3 Thrift Server
+# Verified with Python 3.11+ and Apache HBase 2.5.10-hadoop3 Thrift Server
+# setuptools<81 provides pkg_resources required by happybase==1.2.0 on Python 3.12+
+setuptools>=65.5,<81
 happybase==1.2.0
 thriftpy2>=0.4
 six>=1.16.0
