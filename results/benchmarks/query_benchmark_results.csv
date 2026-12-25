@@ -1,0 +1,6 @@
+query_type,iterations,rows_returned,avg_latency_ms,p50_latency_ms,p95_latency_ms,min_latency_ms,max_latency_ms
+Latest 1 Tick (AAPL),10,1,26.93,29.7,31.29,10.53,31.45
+Latest 100 Ticks (AAPL),10,100,35.68,35.22,41.15,30.22,41.24
+Time-Range Scan (AAPL),10,200,44.5,45.41,50.69,35.0,52.28
+Price & Volume Filter (AAPL),10,200,204.49,206.4,215.32,191.17,215.71
+Multi-Symbol Query (3 Stocks),10,300,181.68,182.33,194.64,163.79,195.66

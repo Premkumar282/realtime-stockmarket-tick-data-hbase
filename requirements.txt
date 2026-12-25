@@ -1,0 +1,22 @@
+# Core HBase & Big Data Python Dependencies
+# Verified with Python 3.11+ and Apache HBase 2.5.10-hadoop3 Thrift Server
+# setuptools<81 provides pkg_resources required by happybase==1.2.0 on Python 3.12+
+setuptools>=65.5,<81
+happybase==1.2.0
+thriftpy2>=0.4
+six>=1.16.0
+
+# Data Processing & Analytics
+pandas>=2.1.0
+numpy>=1.26.0
+
+# Market Data Download (optional live/historical OHLCV fetch, fallback generator included)
+yfinance>=0.2.40
+
+# Dashboard & Interactive Visualization (<1.56.0 avoids deep nested skill templates exceeding Windows MAX_PATH in deep project folders)
+streamlit>=1.36.0,<1.56.0
+plotly>=5.22.0
+
+# Configuration & Testing
+python-dotenv>=1.0.1
+pytest>=8.0.0

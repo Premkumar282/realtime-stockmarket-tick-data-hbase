@@ -1,0 +1,82 @@
+{
+  "timestamp": "2026-12-17T11:03:54Z",
+  "hbase_mode": "hdfs",
+  "host": "localhost",
+  "thrift_port": 9091,
+  "scale_benchmarks": [
+    {
+      "target_records": 10000,
+      "status": "completed",
+      "processed": 10000,
+      "succeeded": 10000,
+      "failed": 0,
+      "batch_size": 1000,
+      "duration_sec": 0.7463,
+      "throughput_rps": 13398.97,
+      "data_gen_sec": 0.036,
+      "notes": ""
+    },
+    {
+      "target_records": 100000,
+      "status": "completed",
+      "processed": 100000,
+      "succeeded": 100000,
+      "failed": 0,
+      "batch_size": 1000,
+      "duration_sec": 6.6351,
+      "throughput_rps": 15071.4,
+      "data_gen_sec": 0.273,
+      "notes": ""
+    },
+    {
+      "target_records": 500000,
+      "status": "completed",
+      "processed": 500000,
+      "succeeded": 500000,
+      "failed": 0,
+      "batch_size": 1000,
+      "duration_sec": 33.9125,
+      "throughput_rps": 14743.83,
+      "data_gen_sec": 1.576,
+      "notes": ""
+    },
+    {
+      "target_records": 1000000,
+      "status": "completed",
+      "processed": 1000000,
+      "succeeded": 1000000,
+      "failed": 0,
+      "batch_size": 1000,
+      "duration_sec": 128.995,
+      "throughput_rps": 7752.24,
+      "data_gen_sec": 2.974,
+      "notes": ""
+    }
+  ],
+  "batch_size_comparison": [
+    {
+      "records": 10000,
+      "batch_size": 100,
+      "duration_sec": 1.1052,
+      "throughput_rps": 9048.3,
+      "succeeded": 10000,
+      "failed": 0
+    },
+    {
+      "records": 10000,
+      "batch_size": 500,
+      "duration_sec": 0.6664,
+      "throughput_rps": 15004.94,
+      "succeeded": 10000,
+      "failed": 0
+    },
+    {
+      "records": 10000,
+      "batch_size": 2000,
+      "duration_sec": 0.4696,
+      "throughput_rps": 21295.29,
+      "succeeded": 10000,
+      "failed": 0
+    }
+  ]
+}

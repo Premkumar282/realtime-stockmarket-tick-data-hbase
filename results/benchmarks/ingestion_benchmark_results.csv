@@ -1,0 +1,5 @@
+target_records,status,processed,succeeded,failed,batch_size,duration_sec,throughput_rps,data_gen_sec,notes
+10000,completed,10000,10000,0,1000,0.7463,13398.97,0.036,
+100000,completed,100000,100000,0,1000,6.6351,15071.4,0.273,
+500000,completed,500000,500000,0,1000,33.9125,14743.83,1.576,
+1000000,completed,1000000,1000000,0,1000,128.995,7752.24,2.974,
